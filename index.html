@@ -3,163 +3,151 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PyEngine: make games and apps in Python</title>
-<meta name="description" content="A game and app engine with a visual editor. Build 3D games, 2D games and desktop apps in Python.">
+<title>PyEngine: a 620 KB game engine in Python</title>
+<meta name="description" content="A game and app engine with a full visual editor. The download is 620 KB. Build 3D games, 2D games and apps in Python.">
+<meta property="og:title" content="Still using engines that suck up 80 GB? What about 620 KB?">
+<meta property="og:description" content="PyEngine: make 3D games, 2D games and apps in Python.">
+<meta property="og:image" content="https://hector6729.github.io/pyEngine/images/share.jpg">
+<meta name="theme-color" content="#bfe2f8">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%23ffc933'/%3E%3Crect x='6' y='6' width='4' height='4' fill='%23062c46'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
 <!--
   EDITING THIS PAGE
-  Change the words between the tags; each part starts with a comment like "SECTION: Get it".
-  Colours are the six values in :root below. Pictures are in images/.
+  Each part starts with a comment like "SECTION: Size". Colours are at the top of style.css.
+  Every <span data-size> shows the download size. size.js replaces it with the size of the newest
+  release's .zip, if the repository is public and you attached a .zip to the release.
 -->
-<style>
-  :root { --paper: #eef1f5; --ink: #1c2230; --panel: #24272e; --blue: #2f6fdb; --red: #c9343a; --green: #2f8042; }
-  * { box-sizing: border-box; }
-  html { scroll-behavior: smooth; }
-  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
-  body { margin: 0; background: var(--paper); color: var(--ink); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; }
-  a { color: var(--blue); }
-  :focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; }
-  img { display: block; width: 100%; height: auto; border-radius: 6px; }
-
-  /* The page's menu is an Explorer panel, as in the editor. */
-  nav { position: fixed; inset: 0 auto 0 0; width: 230px; background: var(--panel); color: #d9dde5; padding: 20px 14px; font-size: 14px; overflow: auto; }
-  nav strong { display: block; margin: 0 6px 14px; font-size: 15px; color: #fff; }
-  nav ul { list-style: none; margin: 0; padding: 0; }
-  nav ul ul { margin-left: 16px; border-left: 1px solid #454a55; padding-left: 6px; }
-  nav a { display: flex; align-items: center; gap: 8px; padding: 4px 6px; border-radius: 4px; color: inherit; text-decoration: none; }
-  nav a:hover { background: #34405a; color: #fff; }
-  nav a::before { content: ""; width: 11px; height: 11px; border-radius: 2px; background: var(--c, #7f9cc9); flex: none; }
-
-  main { margin-left: 230px; padding: 0 clamp(20px, 5vw, 72px); }
-  section { max-width: 1060px; padding: 72px 0 8px; }
-  h1, h2, h3 { line-height: 1.08; letter-spacing: -0.02em; margin: 0 0 16px; }
-  h1 { font-size: clamp(42px, 7vw, 84px); font-weight: 800; max-width: 13ch; }
-  h2 { font-size: clamp(28px, 4vw, 42px); }
-  h3 { font-size: 21px; }
-  p { max-width: 62ch; margin: 0 0 20px; }
-  .button { display: inline-block; background: var(--blue); color: #fff; text-decoration: none; font-weight: 600; padding: 11px 22px; border-radius: 6px; margin: 0 14px 28px 0; }
-  .frame { background: var(--panel); padding: 8px; border-radius: 10px; }
-
-  /* The three kinds of project, marked with the editor's axis colours. */
-  .kinds { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 28px; }
-  .kinds article { border-top: 4px solid var(--c); padding-top: 14px; }
-  .kinds img { aspect-ratio: 8 / 5; object-fit: cover; margin-bottom: 14px; }
-
-  pre { background: var(--panel); color: #e3e6ec; padding: 20px; border-radius: 10px; overflow: auto; font: 14px/1.6 ui-monospace, Menlo, Consolas, monospace; }
-  .split { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 32px; align-items: start; }
-  ul.plain { padding-left: 18px; }
-  dl { display: grid; grid-template-columns: max-content 1fr; gap: 10px 28px; }
-  dt { font-weight: 700; } dd { margin: 0; }
-  footer { padding: 56px 0 32px; font-size: 14px; color: #555d6e; }
-
-  @media (max-width: 800px) {
-    nav { position: static; width: auto; }
-    main { margin-left: 0; }
-    dl { grid-template-columns: 1fr; gap: 2px; } dd { margin-bottom: 12px; }
-  }
-</style>
 </head>
 <body>
 
-<nav aria-label="Page sections">
-  <strong>Explorer</strong>
-  <ul>
-    <li><a href="#top" style="--c:#4fa58b">PyEngine</a>
-      <ul>
-        <li><a href="#make">What you can make</a></li>
-        <li><a href="#script" style="--c:#5cb85c">Scripting</a></li>
-        <li><a href="#editor" style="--c:#d9a441">Editor</a></li>
-        <li><a href="#ship" style="--c:#b07bd6">Publishing</a></li>
-        <li><a href="#get" style="--c:#e0676b">Get it</a></li>
-      </ul>
-    </li>
-  </ul>
-</nav>
+<!-- SECTION: Top -->
+<header class="hero">
+  <nav aria-label="Main">
+    <a class="name" href="#top" id="top">PyEngine</a>
+    <a href="#size">Size</a>
+    <a href="#made">Games</a>
+    <a href="#editor">Editor</a>
+    <a href="#scripts">Scripts</a>
+    <a href="#download">Download</a>
+  </nav>
+  <h1>
+    <span class="ask">Still using engines that suck up 80&nbsp;GB of storage?</span>
+    <span class="answer">What about <span class="keep"><span data-size>620&nbsp;KB</span>?</span></span>
+  </h1>
+  <div class="pitch">
+    <p>PyEngine is a game and app engine with a full visual editor. You write ordinary Python.</p>
+    <a class="button" href="#download">Download PyEngine</a>
+  </div>
+  <picture>
+    <source media="(max-width: 860px)" srcset="images/island-small.webp" width="1100" height="801">
+    <img src="images/island.webp" width="2560" height="1440" fetchpriority="high"
+         alt="A small island with a brick house, trees, a campfire, a dock and floating platforms, built and rendered in PyEngine">
+  </picture>
+</header>
 
 <main>
-  <!-- SECTION: Headline -->
-  <section id="top">
-    <h1>Build the game. Or the app. In Python.</h1>
-    <p>PyEngine is an engine with a real editor: place objects, press Play, and write ordinary Python to make them do things.</p>
-    <a class="button" href="#get">Get PyEngine</a>
-    <div class="frame"><img src="images/editor.png" alt="The PyEngine editor with an obstacle course open: toolbox on the left, 3D view in the middle, object tree on the right"></div>
-  </section>
-
-  <!-- SECTION: What you can make -->
-  <section id="make">
-    <h2>One object tree, three kinds of project</h2>
-    <p>Games and everyday tools are built the same way, so what you learn in one carries to the others.</p>
-    <div class="kinds">
-      <article style="--c: var(--red)">
-        <img src="images/shooter.png" alt="A first person shooter in a brick arena">
-        <h3>3D games</h3>
-        <p>Physics, joints, terrain, water, lights, characters and first person controls.</p>
-      </article>
-      <article style="--c: var(--green)">
-        <img src="images/obby.png" alt="An obstacle course over lava">
-        <h3>Obstacle courses and platformers</h3>
-        <p>3D or 2D: sprites, tile maps, checkpoints, particles and stereo sound.</p>
-      </article>
-      <article style="--c: var(--blue)">
-        <img src="images/spreadsheet.png" alt="A spreadsheet app made in PyEngine">
-        <h3>Apps</h3>
-        <p>Buttons, text boxes and data grids with formulas, for calculators, forms and spreadsheets.</p>
-      </article>
+<!-- SECTION: Size -->
+<section class="size" id="size">
+  <div class="scale" role="img" aria-label="Three squares drawn to scale: an 80 GB engine is huge, PyEngine with everything installed is small, and the PyEngine download is a dot">
+    <div class="block"><b>80&nbsp;GB</b><span>of somebody else’s engine</span></div>
+    <div class="ours">
+      <div class="full"></div><p><b>1.2&nbsp;GB</b><br>PyEngine, everything installed</p>
+      <div class="dot"></div><p><b data-size>620&nbsp;KB</b><br>the PyEngine download</p>
     </div>
-  </section>
+  </div>
+  <div class="words">
+    <h2>These squares are to scale. That dot is PyEngine.</h2>
+    <p>The editor, physics, renderer, multiplayer, docs and five example projects come to <span data-size>620&nbsp;KB</span>. You could keep <span data-copies>129,000</span> copies in 80&nbsp;GB.</p>
+    <p class="fine">The full setup is about 1.2&nbsp;GB on a Mac, downloaded as roughly 450&nbsp;MB. Nearly all of that is Qt, the free toolkit that draws the editor’s windows. Python is separate.</p>
+  </div>
+</section>
 
-  <!-- SECTION: Scripting -->
-  <section id="script">
-    <h2>Scripts are just Python</h2>
-    <div class="split">
-      <div>
-        <p>No new language to learn. Find an object by name, connect to its events and change its properties.</p>
-        <ul class="plain">
-          <li>Wait with <code>await wait(1)</code>, animate with <code>tween</code></li>
-          <li>Host and join multiplayer games</li>
-          <li>Save data, read files, call web services</li>
-          <li>Write the hot parts in compiled Python or C (desktop builds)</li>
-        </ul>
-      </div>
-<pre><code>door = game.workspace.find("Door")
+<!-- SECTION: Games -->
+<section class="made" id="made">
+  <h2>Small engine, real games</h2>
+  <div class="works">
+    <figure class="big">
+      <video src="video/shooter.mp4" poster="images/shooter.jpg" width="1120" height="700" muted loop playsinline preload="none" aria-label="Gameplay of a first person shooter in a brick arena"></video>
+      <figcaption><b>Scrapyard</b> A first person shooter with waves of bots, headshots and reloading, in 196 lines of script.</figcaption>
+    </figure>
+    <figure>
+      <video src="video/obby.mp4" poster="images/obby.jpg" width="1120" height="700" muted loop playsinline preload="none" aria-label="Gameplay of an obstacle course over lava"></video>
+      <figcaption><b>Obstacle course</b> Jump across the lava to the gem. 35 lines.</figcaption>
+    </figure>
+    <figure>
+      <img src="images/spreadsheet.webp" width="1120" height="700" loading="lazy" alt="A spreadsheet with items, costs and a total">
+      <figcaption><b>Spreadsheet</b> Not a game at all. Formulas, saving, 27 lines.</figcaption>
+    </figure>
+  </div>
+  <p class="after">All three come with the download, so you can open them and see how they work. <button type="button" id="motion">Pause the videos</button></p>
+</section>
 
-def open_door(other):
-    if other.name == "Player":
-        up = door.position + Vector3(0, 0, 6)
-        tween(door, 1, position=up)
+<!-- SECTION: Editor -->
+<section class="editor" id="editor">
+  <div class="words">
+    <h2>The whole editor is in there</h2>
+    <p>The island at the top of this page, open in PyEngine. Drag objects around, sculpt the ground, animate on a timeline, then press Play.</p>
+  </div>
+  <img src="images/editor.webp" width="2400" height="1433" loading="lazy" alt="The PyEngine editor showing the island, with a toolbox on the left and the object tree and properties on the right">
+  <ul>
+    <li><b>Play Here</b> Run the game inside the editor and change it while it plays.</li>
+    <li><b>Ready-made objects</b> Houses, trees, doors, enemies, coins and lamps to drop in.</li>
+    <li><b>Physics</b> Hinges, springs, ropes, water and characters that walk and jump.</li>
+    <li><b>Multiplayer</b> Host a game and let friends join it over the network.</li>
+  </ul>
+</section>
+
+<!-- SECTION: Scripts -->
+<section class="scripts" id="scripts">
+  <div class="words">
+    <h2>If you know Python, you know the scripting</h2>
+    <p>Find an object, listen for something to happen, change a property. Here a door slides up when the player touches it.</p>
+    <p>Need more speed? On desktop, a script can be compiled Python or C.</p>
+  </div>
+<pre tabindex="0"><code>door = game.workspace.find(<i>"Door"</i>)
+
+<b>def</b> open_door(other):
+    <b>if</b> other.name == <i>"Player"</i>:
+        up = door.position + Vector3(<u>0</u>, <u>0</u>, <u>6</u>)
+        tween(door, <u>1</u>, position=up)
 
 door.touched.connect(open_door)</code></pre>
-    </div>
-  </section>
+</section>
 
-  <!-- SECTION: Editor -->
-  <section id="editor">
-    <h2>An editor, not just a library</h2>
-    <p>Explorer and Properties panels, drag handles to move, resize and rotate, a terrain brush, an animation timeline, undo for everything, and Play Here to change a game while it runs.</p>
-  </section>
+<!-- SECTION: Sharing -->
+<section class="share">
+  <h2>Then give it to people</h2>
+  <dl>
+    <div><dt>Website</dt><dd>Plays in the browser. Put the folder on any web host.</dd></div>
+    <div><dt>itch.io</dt><dd>One .zip, ready to upload.</dd></div>
+    <div><dt>Desktop app</dt><dd>Opens without Python, on the kind of computer that built it.</dd></div>
+    <div><dt>Server</dt><dd>Keeps a multiplayer game running.</dd></div>
+  </dl>
+</section>
 
-  <!-- SECTION: Publishing -->
-  <section id="ship">
-    <h2>Send it to other people</h2>
-    <dl>
-      <dt>Desktop app</dt><dd>Runs without Python installed, on the kind of computer that built it.</dd>
-      <dt>Website</dt><dd>Plays in the browser. Upload the folder to any web host.</dd>
-      <dt>Website .zip</dt><dd>Ready to upload to itch.io.</dd>
-      <dt>Multiplayer server</dt><dd>For a computer that stays on.</dd>
-    </dl>
-  </section>
-
-  <!-- SECTION: Get it -->
-  <section id="get">
-    <h2>Get it</h2>
-    <p>Download the source from the latest release. You need Python 3.12 or newer.</p>
-    <a class="button" href="https://github.com/Hector6729/pyEngine/releases/latest">Download the latest release</a>
-    <p>Then, in a terminal inside the unzipped folder:</p>
-<pre><code>python3 -m pip install "PySide6&gt;=6.10" "moderngl&gt;=5.12" "pymunk&gt;=7"
-python3 -m pyengine.editor</code></pre>
-    <p>Scripts in a project are not sandboxed, so only open projects from people you trust.</p>
-    <footer>PyEngine is made by <a href="https://github.com/Hector6729">Hector6729</a>.</footer>
-  </section>
+<!-- SECTION: Download -->
+<section class="download" id="download">
+  <div class="words">
+    <h2>Up and running in three steps</h2>
+    <p>Free and open source. You need Python 3.12 or newer.</p>
+    <a class="button" data-download href="https://github.com/Hector6729/pyEngine/releases/latest">Download PyEngine, <span data-size>620&nbsp;KB</span></a>
+  </div>
+  <ol>
+    <li>Unzip it and open a terminal in that folder.</li>
+    <li>Install Qt and two small libraries, about 450&nbsp;MB, once:
+      <div class="command"><code>python3 -m pip install PySide6 moderngl pymunk</code><button type="button">Copy</button></div></li>
+    <li>Open the editor:
+      <div class="command"><code>python3 -m pyengine.editor</code><button type="button">Copy</button></div></li>
+  </ol>
+  <p class="fine">Scripts in a project can do anything Python can, so only open projects from people you trust.</p>
+</section>
 </main>
 
+<footer>
+  <p>PyEngine by <a href="https://github.com/Hector6729">Hector6729</a>. MIT license.</p>
+  <p>Every picture of a game here was rendered by PyEngine.</p>
+</footer>
+<script src="size.js"></script>
 </body>
 </html>
