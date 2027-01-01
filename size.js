@@ -41,3 +41,21 @@ for (const button of document.querySelectorAll(".command button")) button.onclic
   catch { getSelection().selectAllChildren(code); button.textContent = "Selected"; }
   setTimeout(() => button.textContent = "Copy", 1600);
 };
+
+// The playable game is the "Website" build of examples/shooter. It loads only when asked for.
+const play = document.getElementById("play");
+if (matchMedia("(any-pointer: fine)").matches) play.onclick = () => {
+  const stage = play.parentElement, video = stage.querySelector("video"), frame = document.createElement("iframe");
+  frame.src = "play/index.html";
+  frame.title = "Scrapyard, playable";
+  frame.allow = "autoplay; fullscreen";
+  frame.onload = () => frame.contentWindow.focus();
+  videos.splice(videos.indexOf(video), 1);
+  watch.unobserve(video);
+  stage.replaceChildren(frame);
+  stage.scrollIntoView({ block: "center" });
+};
+else {  // phones have no keyboard or mouse to play with
+  play.remove();
+  document.getElementById("playnote").textContent = "Playable here on a computer.";
+}
