@@ -1,0 +1,13 @@
+[project]
+name = "pyengine"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = ["PySide6>=6.10", "moderngl>=5.12", "pymunk>=7"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+export = ["pyinstaller>=6.22"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

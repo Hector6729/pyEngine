@@ -1,0 +1,616 @@
+{
+  "class": "Game",
+  "id": "2837c5bc9b344871be2d2b4de5ac0860",
+  "props": {
+    "name": "Platformer"
+  },
+  "children": [
+    {
+      "class": "Workspace",
+      "id": "b5c1fb5ac97b48c89a25e9a40c1452cf",
+      "props": {
+        "name": "Workspace",
+        "gravity": [
+          0.0,
+          -900.0
+        ],
+        "background": [
+          40,
+          44,
+          52
+        ],
+        "gravity_3d": [
+          0.0,
+          -60.0,
+          0.0
+        ]
+      },
+      "children": [
+        {
+          "class": "TileMap",
+          "id": "9f5e296102c045d98d64cb5e3e0060b2",
+          "props": {
+            "name": "Ground",
+            "position": [
+              -150.0,
+              20.0
+            ],
+            "rotation": 0.0,
+            "visible": true,
+            "z_index": 0,
+            "tile_size": 20,
+            "tiles": "ggggggggggggggggggggggggg.....gggggggggggggggggggg.................gggggggggggggggg\nddddddddddddddddddddddddd.....dddddddddddddddddddd.................dddddddddddddddd"
+          },
+          "children": [
+            {
+              "class": "TileType",
+              "id": "703db6ef83dd4f1b801eeb45efd826b4",
+              "props": {
+                "name": "Grass",
+                "symbol": "g",
+                "color": [
+                  90,
+                  160,
+                  90
+                ],
+                "image": "",
+                "solid": true
+              },
+              "children": []
+            },
+            {
+              "class": "TileType",
+              "id": "48ef77d195254db7a75b96ccfdf3a25a",
+              "props": {
+                "name": "Dirt",
+                "symbol": "d",
+                "color": [
+                  130,
+                  95,
+                  60
+                ],
+                "image": "",
+                "solid": true
+              },
+              "children": []
+            }
+          ]
+        },
+        {
+          "class": "Sprite",
+          "id": "f099ea04120549848775afc30debf1b1",
+          "props": {
+            "name": "Step1",
+            "position": [
+              925.0,
+              80.0
+            ],
+            "rotation": 0.0,
+            "visible": true,
+            "z_index": 0,
+            "size": [
+              130.0,
+              20.0
+            ],
+            "color": [
+              120,
+              120,
+              140
+            ],
+            "image": "",
+            "flip_x": false,
+            "physics": "static",
+            "can_collide": true,
+            "velocity": [
+              0.0,
+              0.0
+            ],
+            "friction": 0.7,
+            "bounce": 0.0,
+            "fixed_rotation": true
+          },
+          "children": []
+        },
+        {
+          "class": "Sprite",
+          "id": "5a93efa368d84f97bc3640a04938c491",
+          "props": {
+            "name": "Step2",
+            "position": [
+              1080.0,
+              140.0
+            ],
+            "rotation": 0.0,
+            "visible": true,
+            "z_index": 0,
+            "size": [
+              130.0,
+              20.0
+            ],
+            "color": [
+              120,
+              120,
+              140
+            ],
+            "image": "",
+            "flip_x": false,
+            "physics": "static",
+            "can_collide": true,
+            "velocity": [
+              0.0,
+              0.0
+            ],
+            "friction": 0.7,
+            "bounce": 0.0,
+            "fixed_rotation": true
+          },
+          "children": []
+        },
+        {
+          "class": "Folder",
+          "id": "aa9e209395cc4aed9d962c019b40f7b2",
+          "props": {
+            "name": "Hazards"
+          },
+          "children": [
+            {
+              "class": "Sprite",
+              "id": "fa4c1069908e405bacda718d0fafff1f",
+              "props": {
+                "name": "Spikes",
+                "position": [
+                  650.0,
+                  28.0
+                ],
+                "rotation": 0.0,
+                "visible": true,
+                "z_index": 0,
+                "size": [
+                  40.0,
+                  16.0
+                ],
+                "color": [
+                  220,
+                  70,
+                  70
+                ],
+                "image": "",
+                "flip_x": false,
+                "physics": "static",
+                "can_collide": false,
+                "velocity": [
+                  0.0,
+                  0.0
+                ],
+                "friction": 0.7,
+                "bounce": 0.0,
+                "fixed_rotation": true
+              },
+              "children": []
+            }
+          ]
+        },
+        {
+          "class": "Folder",
+          "id": "175f4a73e0ad45d49a709f4f8cb232d5",
+          "props": {
+            "name": "Coins"
+          },
+          "children": [
+            {
+              "class": "Sprite",
+              "id": "68530efc6bfe4d5eb45de64307031bd6",
+              "props": {
+                "name": "Coin1",
+                "position": [
+                  200.0,
+                  45.0
+                ],
+                "rotation": 0.0,
+                "visible": true,
+                "z_index": 0,
+                "size": [
+                  18.0,
+                  18.0
+                ],
+                "color": [
+                  255,
+                  215,
+                  0
+                ],
+                "image": "",
+                "flip_x": false,
+                "physics": "static",
+                "can_collide": false,
+                "velocity": [
+                  0.0,
+                  0.0
+                ],
+                "friction": 0.7,
+                "bounce": 0.0,
+                "fixed_rotation": true
+              },
+              "children": []
+            },
+            {
+              "class": "Sprite",
+              "id": "5a9f9a694c954130a40a60353b211a2a",
+              "props": {
+                "name": "Coin2",
+                "position": [
+                  400.0,
+                  125.0
+                ],
+                "rotation": 0.0,
+                "visible": true,
+                "z_index": 0,
+                "size": [
+                  18.0,
+                  18.0
+                ],
+                "color": [
+                  255,
+                  215,
+                  0
+                ],
+                "image": "",
+                "flip_x": false,
+                "physics": "static",
+                "can_collide": false,
+                "velocity": [
+                  0.0,
+                  0.0
+                ],
+                "friction": 0.7,
+                "bounce": 0.0,
+                "fixed_rotation": true
+              },
+              "children": []
+            },
+            {
+              "class": "Sprite",
+              "id": "f3ea622ff15e4920ae51410185ad6766",
+              "props": {
+                "name": "Coin3",
+                "position": [
+                  920.0,
+                  120.0
+                ],
+                "rotation": 0.0,
+                "visible": true,
+                "z_index": 0,
+                "size": [
+                  18.0,
+                  18.0
+                ],
+                "color": [
+                  255,
+                  215,
+                  0
+                ],
+                "image": "",
+                "flip_x": false,
+                "physics": "static",
+                "can_collide": false,
+                "velocity": [
+                  0.0,
+                  0.0
+                ],
+                "friction": 0.7,
+                "bounce": 0.0,
+                "fixed_rotation": true
+              },
+              "children": []
+            },
+            {
+              "class": "Sprite",
+              "id": "a978c6f680af4eeb90f4ff3f4c4ed479",
+              "props": {
+                "name": "Coin4",
+                "position": [
+                  1070.0,
+                  180.0
+                ],
+                "rotation": 0.0,
+                "visible": true,
+                "z_index": 0,
+                "size": [
+                  18.0,
+                  18.0
+                ],
+                "color": [
+                  255,
+                  215,
+                  0
+                ],
+                "image": "",
+                "flip_x": false,
+                "physics": "static",
+                "can_collide": false,
+                "velocity": [
+                  0.0,
+                  0.0
+                ],
+                "friction": 0.7,
+                "bounce": 0.0,
+                "fixed_rotation": true
+              },
+              "children": []
+            }
+          ]
+        },
+        {
+          "class": "Sprite",
+          "id": "0a709c1bb4714bd3875f3a816a5ad907",
+          "props": {
+            "name": "Goal",
+            "position": [
+              1440.0,
+              60.0
+            ],
+            "rotation": 0.0,
+            "visible": true,
+            "z_index": 0,
+            "size": [
+              24.0,
+              80.0
+            ],
+            "color": [
+              80,
+              180,
+              255
+            ],
+            "image": "",
+            "flip_x": false,
+            "physics": "static",
+            "can_collide": false,
+            "velocity": [
+              0.0,
+              0.0
+            ],
+            "friction": 0.7,
+            "bounce": 0.0,
+            "fixed_rotation": true
+          },
+          "children": []
+        },
+        {
+          "class": "Sprite",
+          "id": "a5d8eb62f1e04701a38b7a6539adc93d",
+          "props": {
+            "name": "Player",
+            "position": [
+              0.0,
+              45.0
+            ],
+            "rotation": 0.0,
+            "visible": true,
+            "z_index": 1,
+            "size": [
+              28.0,
+              40.0
+            ],
+            "color": [
+              240,
+              180,
+              40
+            ],
+            "image": "",
+            "flip_x": false,
+            "physics": "dynamic",
+            "can_collide": true,
+            "velocity": [
+              0.0,
+              0.0
+            ],
+            "friction": 0.0,
+            "bounce": 0.0,
+            "fixed_rotation": true
+          },
+          "children": []
+        },
+        {
+          "class": "Camera2D",
+          "id": "82b4056305a84f6faf49e556c556e18f",
+          "props": {
+            "name": "Camera",
+            "position": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "visible": true,
+            "z_index": 0,
+            "target": "a5d8eb62f1e04701a38b7a6539adc93d",
+            "zoom": 1.0
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "class": "Lighting",
+      "id": "0670764ae19d49519b33e44de4611ee1",
+      "props": {
+        "name": "Lighting",
+        "sun_direction": [
+          0.4,
+          1.0,
+          0.3
+        ],
+        "sun_color": [
+          255,
+          250,
+          235
+        ],
+        "ambient": [
+          100,
+          105,
+          120
+        ],
+        "sky": [
+          135,
+          190,
+          235
+        ]
+      },
+      "children": []
+    },
+    {
+      "class": "Gui",
+      "id": "3869e119aa344b1b8e519a3521d970c1",
+      "props": {
+        "name": "Gui"
+      },
+      "children": [
+        {
+          "class": "Window",
+          "id": "61d6040f715940e6a6df1c5098f0d98f",
+          "props": {
+            "name": "Game",
+            "title": "Platformer",
+            "width": 800,
+            "height": 500,
+            "show_world": true
+          },
+          "children": [
+            {
+              "class": "Label",
+              "id": "59d6abc9b39645c8a6e795f8d16d90a7",
+              "props": {
+                "name": "Score",
+                "position": [
+                  0.0,
+                  12.0,
+                  0.0,
+                  8.0
+                ],
+                "size": [
+                  0.0,
+                  200.0,
+                  0.0,
+                  30.0
+                ],
+                "visible": true,
+                "text_size": 20,
+                "text": "",
+                "align": "left"
+              },
+              "children": []
+            },
+            {
+              "class": "Label",
+              "id": "fb4341757d654ef2bbef9a42530d7e14",
+              "props": {
+                "name": "Message",
+                "position": [
+                  0.0,
+                  0.0,
+                  0.2,
+                  0.0
+                ],
+                "size": [
+                  1.0,
+                  0.0,
+                  0.0,
+                  50.0
+                ],
+                "visible": true,
+                "text_size": 32,
+                "text": "",
+                "align": "center"
+              },
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "class": "Scripts",
+      "id": "5c22629d848744cd80fb9e981206f4ac",
+      "props": {
+        "name": "Scripts"
+      },
+      "children": [
+        {
+          "class": "Script",
+          "id": "2ddff71835da4dafa5c66cf63c992e71",
+          "props": {
+            "name": "Main",
+            "language": "python",
+            "compiled": false,
+            "enabled": true
+          },
+          "source_file": "Main_2ddff71835da4dafa5c66cf63c992e71.py",
+          "children": []
+        }
+      ]
+    },
+    {
+      "class": "Storage",
+      "id": "f6745aba23804a1c97d4533bdd48b2a1",
+      "props": {
+        "name": "Storage"
+      },
+      "children": []
+    },
+    {
+      "class": "Assets",
+      "id": "65e7bd04362b45a9964a9762f329583c",
+      "props": {
+        "name": "Assets"
+      },
+      "children": [
+        {
+          "class": "Sound",
+          "id": "2cbffdff1317462da98020ff5f5537c2",
+          "props": {
+            "name": "Coin",
+            "file": "coin.wav",
+            "volume": 0.5,
+            "looped": false,
+            "autoplay": false
+          },
+          "children": []
+        },
+        {
+          "class": "Sound",
+          "id": "8344bae232e545059bcb2cb9533daf22",
+          "props": {
+            "name": "Jump",
+            "file": "jump.wav",
+            "volume": 0.5,
+            "looped": false,
+            "autoplay": false
+          },
+          "children": []
+        },
+        {
+          "class": "Sound",
+          "id": "fe3e6e115d654bdb8f6127d92d629d4d",
+          "props": {
+            "name": "Win",
+            "file": "win.wav",
+            "volume": 0.5,
+            "looped": false,
+            "autoplay": false
+          },
+          "children": []
+        },
+        {
+          "class": "Sound",
+          "id": "bba5a488d9244ba781118b84df588664",
+          "props": {
+            "name": "Fail",
+            "file": "fail.wav",
+            "volume": 0.5,
+            "looped": false,
+            "autoplay": false
+          },
+          "children": []
+        }
+      ]
+    }
+  ]
+}

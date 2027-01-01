@@ -1,0 +1,932 @@
+{
+  "class": "Game",
+  "id": "d0510f10b2cc49758f4ef38ba042e7c6",
+  "props": {
+    "name": "Obby",
+    "attributes": "",
+    "tags": ""
+  },
+  "children": [
+    {
+      "class": "Workspace",
+      "id": "b5112551f7754683a8bf05947021be70",
+      "props": {
+        "name": "Workspace",
+        "attributes": "",
+        "tags": "",
+        "gravity": [
+          0.0,
+          -900.0
+        ],
+        "background": [
+          40,
+          44,
+          52
+        ],
+        "gravity_3d": [
+          0.0,
+          0.0,
+          -60.0
+        ],
+        "fall_height": -100.0,
+        "fall_height_2d": -2000.0,
+        "camera": null
+      },
+      "children": [
+        {
+          "class": "Folder",
+          "id": "243fe8dcff384b1293375b48928beef3",
+          "props": {
+            "name": "Pads",
+            "attributes": "",
+            "tags": ""
+          },
+          "children": [
+            {
+              "class": "Part",
+              "id": "017ce9d8fb614e3495084e6286a2a499",
+              "props": {
+                "name": "Start",
+                "attributes": "",
+                "tags": "",
+                "position": [
+                  0.0,
+                  0.0,
+                  -0.5
+                ],
+                "rotation": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "visible": true,
+                "size": [
+                  12.0,
+                  16.0,
+                  1.0
+                ],
+                "color": [
+                  90,
+                  160,
+                  90
+                ],
+                "shape": "box",
+                "material": "grass",
+                "transparency": 0.0,
+                "texture": "",
+                "texture_size": 4.0,
+                "anchored": true,
+                "can_collide": true,
+                "velocity": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "tumbles": false,
+                "angular_velocity": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "casts_shadow": true,
+                "density": 1.0,
+                "friction": 0.5,
+                "bounce": 0.0,
+                "gravity": 1.0
+              },
+              "children": []
+            },
+            {
+              "class": "Part",
+              "id": "f74c186e73454ecd8c81c99d8cd031b6",
+              "props": {
+                "name": "Stone1",
+                "attributes": "",
+                "tags": "",
+                "position": [
+                  0.0,
+                  15.0,
+                  -0.5
+                ],
+                "rotation": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "visible": true,
+                "size": [
+                  6.0,
+                  8.0,
+                  1.0
+                ],
+                "color": [
+                  150,
+                  150,
+                  165
+                ],
+                "shape": "box",
+                "material": "concrete",
+                "transparency": 0.0,
+                "texture": "",
+                "texture_size": 4.0,
+                "anchored": true,
+                "can_collide": true,
+                "velocity": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "tumbles": false,
+                "angular_velocity": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "casts_shadow": true,
+                "density": 1.0,
+                "friction": 0.5,
+                "bounce": 0.0,
+                "gravity": 1.0
+              },
+              "children": []
+            },
+            {
+              "class": "Part",
+              "id": "941f9c113ef54caab06e10d207195f35",
+              "props": {
+                "name": "Stone2",
+                "attributes": "",
+                "tags": "",
+                "position": [
+                  0.0,
+                  26.0,
+                  1.0
+                ],
+                "rotation": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "visible": true,
+                "size": [
+                  6.0,
+                  8.0,
+                  1.0
+                ],
+                "color": [
+                  150,
+                  150,
+                  165
+                ],
+                "shape": "box",
+                "material": "concrete",
+                "transparency": 0.0,
+                "texture": "",
+                "texture_size": 4.0,
+                "anchored": true,
+                "can_collide": true,
+                "velocity": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "tumbles": false,
+                "angular_velocity": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "casts_shadow": true,
+                "density": 1.0,
+                "friction": 0.5,
+                "bounce": 0.0,
+                "gravity": 1.0
+              },
+              "children": []
+            },
+            {
+              "class": "Part",
+              "id": "4be03f7e1e7c4cc5bc6aa61fd466c97e",
+              "props": {
+                "name": "Stone3",
+                "attributes": "",
+                "tags": "",
+                "position": [
+                  0.0,
+                  37.0,
+                  2.5
+                ],
+                "rotation": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "visible": true,
+                "size": [
+                  6.0,
+                  8.0,
+                  1.0
+                ],
+                "color": [
+                  150,
+                  150,
+                  165
+                ],
+                "shape": "box",
+                "material": "concrete",
+                "transparency": 0.0,
+                "texture": "",
+                "texture_size": 4.0,
+                "anchored": true,
+                "can_collide": true,
+                "velocity": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "tumbles": false,
+                "angular_velocity": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "casts_shadow": true,
+                "density": 1.0,
+                "friction": 0.5,
+                "bounce": 0.0,
+                "gravity": 1.0
+              },
+              "children": []
+            },
+            {
+              "class": "Part",
+              "id": "961852fe34794bd7b1c3208113963e67",
+              "props": {
+                "name": "Finish",
+                "attributes": "",
+                "tags": "",
+                "position": [
+                  0.0,
+                  64.0,
+                  2.5
+                ],
+                "rotation": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "visible": true,
+                "size": [
+                  12.0,
+                  16.0,
+                  1.0
+                ],
+                "color": [
+                  90,
+                  160,
+                  90
+                ],
+                "shape": "box",
+                "material": "grass",
+                "transparency": 0.0,
+                "texture": "",
+                "texture_size": 4.0,
+                "anchored": true,
+                "can_collide": true,
+                "velocity": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "tumbles": false,
+                "angular_velocity": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "casts_shadow": true,
+                "density": 1.0,
+                "friction": 0.5,
+                "bounce": 0.0,
+                "gravity": 1.0
+              },
+              "children": []
+            }
+          ]
+        },
+        {
+          "class": "Part",
+          "id": "82475487d67541b2b2222762a1d554bc",
+          "props": {
+            "name": "Moving",
+            "attributes": "",
+            "tags": "",
+            "position": [
+              0.0,
+              49.0,
+              2.5
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "visible": true,
+            "size": [
+              6.0,
+              8.0,
+              1.0
+            ],
+            "color": [
+              200,
+              130,
+              60
+            ],
+            "shape": "box",
+            "material": "wood",
+            "transparency": 0.0,
+            "texture": "",
+            "texture_size": 4.0,
+            "anchored": true,
+            "can_collide": true,
+            "velocity": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "tumbles": false,
+            "angular_velocity": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "casts_shadow": true,
+            "density": 1.0,
+            "friction": 0.5,
+            "bounce": 0.0,
+            "gravity": 1.0
+          },
+          "children": []
+        },
+        {
+          "class": "Part",
+          "id": "9ff388b03f4646a89ef7adca0c53518a",
+          "props": {
+            "name": "Lava",
+            "attributes": "",
+            "tags": "",
+            "position": [
+              0.0,
+              32.0,
+              -14.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "visible": true,
+            "size": [
+              60.0,
+              100.0,
+              1.0
+            ],
+            "color": [
+              235,
+              75,
+              30
+            ],
+            "shape": "box",
+            "material": "concrete",
+            "transparency": 0.0,
+            "texture": "",
+            "texture_size": 4.0,
+            "anchored": true,
+            "can_collide": false,
+            "velocity": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "tumbles": false,
+            "angular_velocity": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "casts_shadow": true,
+            "density": 1.0,
+            "friction": 0.5,
+            "bounce": 0.0,
+            "gravity": 1.0
+          },
+          "children": []
+        },
+        {
+          "class": "Part",
+          "id": "87255174e39d4232b87a07b4293a2b49",
+          "props": {
+            "name": "Goal",
+            "attributes": "",
+            "tags": "",
+            "position": [
+              0.0,
+              68.0,
+              6.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "visible": true,
+            "size": [
+              3.0,
+              1.0,
+              6.0
+            ],
+            "color": [
+              80,
+              180,
+              255
+            ],
+            "shape": "box",
+            "material": "neon",
+            "transparency": 0.0,
+            "texture": "",
+            "texture_size": 4.0,
+            "anchored": true,
+            "can_collide": false,
+            "velocity": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "tumbles": false,
+            "angular_velocity": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "casts_shadow": true,
+            "density": 1.0,
+            "friction": 0.5,
+            "bounce": 0.0,
+            "gravity": 1.0
+          },
+          "children": []
+        },
+        {
+          "class": "MeshPart",
+          "id": "b8861e1bb7f64bcbab57c2a4e9d6a218",
+          "props": {
+            "name": "Gem",
+            "attributes": "",
+            "tags": "",
+            "position": [
+              0.0,
+              68.0,
+              9.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "visible": true,
+            "size": [
+              2.0,
+              2.0,
+              3.0
+            ],
+            "color": [
+              255,
+              255,
+              255
+            ],
+            "shape": "box",
+            "material": "plastic",
+            "transparency": 0.0,
+            "texture": "",
+            "texture_size": 4.0,
+            "anchored": true,
+            "can_collide": false,
+            "velocity": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "tumbles": false,
+            "angular_velocity": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "casts_shadow": true,
+            "density": 1.0,
+            "friction": 0.5,
+            "bounce": 0.0,
+            "gravity": 1.0,
+            "mesh": "gem.gltf"
+          },
+          "children": []
+        },
+        {
+          "class": "PointLight",
+          "id": "4d027dc6bd3f49bfb68d1e132a2d3bfb",
+          "props": {
+            "name": "GoalLight",
+            "attributes": "",
+            "tags": "",
+            "position": [
+              0.0,
+              65.0,
+              8.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "visible": true,
+            "enabled": true,
+            "color": [
+              255,
+              244,
+              214
+            ],
+            "brightness": 1.0,
+            "range": 18.0,
+            "shadows": true,
+            "angle": 360.0
+          },
+          "children": []
+        },
+        {
+          "class": "Character",
+          "id": "f3e1c24d215c4396bd622d4ef42af545",
+          "props": {
+            "name": "Player",
+            "attributes": "",
+            "tags": "",
+            "position": [
+              0.0,
+              0.0,
+              2.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "visible": true,
+            "size": [
+              2.0,
+              2.0,
+              4.0
+            ],
+            "color": [
+              240,
+              180,
+              40
+            ],
+            "shape": "box",
+            "material": "plastic",
+            "transparency": 0.0,
+            "texture": "",
+            "texture_size": 4.0,
+            "anchored": false,
+            "can_collide": true,
+            "velocity": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "tumbles": false,
+            "angular_velocity": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "casts_shadow": true,
+            "density": 1.0,
+            "friction": 0.5,
+            "bounce": 0.0,
+            "gravity": 1.0,
+            "skin": [
+              238,
+              190,
+              150
+            ],
+            "trousers": [
+              56,
+              64,
+              92
+            ],
+            "faces_movement": true
+          },
+          "children": [
+            {
+              "class": "Controller",
+              "id": "a5dc1d0d562d42629e9f020e8875007f",
+              "props": {
+                "name": "Controller",
+                "attributes": "",
+                "tags": "",
+                "walk_speed": 14.0,
+                "run_speed": 0.0,
+                "acceleration": 8.0,
+                "jump_power": 20.0,
+                "extra_jumps": 0,
+                "enabled": true,
+                "step_height": 1.2,
+                "player": true,
+                "health": 100.0,
+                "max_health": 100.0,
+                "heal_rate": 0.0,
+                "respawn_after": 3.0
+              },
+              "children": []
+            }
+          ]
+        },
+        {
+          "class": "Camera3D",
+          "id": "77b2eae86be94be9a66adfe173ba8ded",
+          "props": {
+            "name": "Camera",
+            "attributes": "",
+            "tags": "",
+            "target": "f3e1c24d215c4396bd622d4ef42af545",
+            "focus": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "distance": 24.0,
+            "yaw": 0.0,
+            "pitch": 25.0,
+            "fov": 70.0,
+            "first_person": false,
+            "can_turn": true,
+            "can_zoom": true,
+            "closest": 6.0,
+            "farthest": 120.0,
+            "avoid_walls": true
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "class": "Lighting",
+      "id": "0577366a35db4636a8324e408617f730",
+      "props": {
+        "name": "Lighting",
+        "attributes": "",
+        "tags": "",
+        "sun_direction": [
+          0.4,
+          -0.3,
+          1.0
+        ],
+        "sun_color": [
+          255,
+          250,
+          235
+        ],
+        "ambient": [
+          100,
+          105,
+          120
+        ],
+        "sky": [
+          135,
+          190,
+          235
+        ],
+        "shadows": true
+      },
+      "children": [
+        {
+          "class": "Sky",
+          "id": "488c42b26c8348eaa2d1874bfb37a53c",
+          "props": {
+            "name": "Sky",
+            "attributes": "",
+            "tags": "",
+            "enabled": true,
+            "top": [
+              80,
+              140,
+              220
+            ],
+            "horizon": [
+              190,
+              220,
+              245
+            ]
+          },
+          "children": []
+        },
+        {
+          "class": "Sun",
+          "id": "d83e0a3ff92f47bfa1b8bf24ba6ca81d",
+          "props": {
+            "name": "Sun",
+            "attributes": "",
+            "tags": "",
+            "enabled": true,
+            "direction": [
+              0.4,
+              -0.3,
+              1.0
+            ],
+            "color": [
+              255,
+              250,
+              235
+            ],
+            "brightness": 1.0,
+            "shadows": true,
+            "ambient": [
+              100,
+              105,
+              120
+            ]
+          },
+          "children": []
+        },
+        {
+          "class": "Fog",
+          "id": "abe6c12b829d4863b5c9ad6281f71bdc",
+          "props": {
+            "name": "Fog",
+            "attributes": "",
+            "tags": "",
+            "enabled": true,
+            "color": [
+              190,
+              210,
+              230
+            ],
+            "start": 90.0,
+            "end": 260.0
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "class": "Gui",
+      "id": "e8bcb5671a6542e98f7c3bd4c773fd82",
+      "props": {
+        "name": "Gui",
+        "attributes": "",
+        "tags": ""
+      },
+      "children": [
+        {
+          "class": "Window",
+          "id": "48d99c28fb004558ac4bda69d0a083cd",
+          "props": {
+            "name": "Game",
+            "attributes": "",
+            "tags": "",
+            "title": "Obstacle course",
+            "width": 900,
+            "height": 560,
+            "background": "",
+            "resizable": true,
+            "fullscreen": false,
+            "show_world": true
+          },
+          "children": [
+            {
+              "class": "Label",
+              "id": "b28ef958faee4326b0cd88a04a00cc08",
+              "props": {
+                "name": "Message",
+                "attributes": "",
+                "tags": "",
+                "position": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  10.0
+                ],
+                "size": [
+                  1.0,
+                  0.0,
+                  0.0,
+                  40.0
+                ],
+                "visible": true,
+                "enabled": true,
+                "tooltip": "",
+                "z_index": 0,
+                "transparency": 0.0,
+                "text_size": 22,
+                "bold": false,
+                "background": "",
+                "text_color": "",
+                "corner_radius": 0,
+                "border_color": "",
+                "border_width": 1,
+                "text": "WASD to move, Space to jump, drag to look",
+                "align": "center",
+                "vertical_align": "center",
+                "wrap": false
+              },
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "class": "Scripts",
+      "id": "b6b1e672a94a4b748af79935cba22951",
+      "props": {
+        "name": "Scripts",
+        "attributes": "",
+        "tags": ""
+      },
+      "children": [
+        {
+          "class": "Script",
+          "id": "b0d6da34083049c18beaf00383a0abc5",
+          "props": {
+            "name": "Rules",
+            "attributes": "",
+            "tags": "",
+            "language": "python",
+            "compiled": false,
+            "enabled": true,
+            "runs_on": "everywhere"
+          },
+          "source_file": "Rules_b0d6da34083049c18beaf00383a0abc5.py",
+          "children": []
+        }
+      ]
+    },
+    {
+      "class": "Storage",
+      "id": "ec078b4a6df941429b2bb22536a6f6e6",
+      "props": {
+        "name": "Storage",
+        "attributes": "",
+        "tags": ""
+      },
+      "children": []
+    },
+    {
+      "class": "Assets",
+      "id": "1eb8a8566d4445ad9e3676a4ae1c209a",
+      "props": {
+        "name": "Assets",
+        "attributes": "",
+        "tags": ""
+      },
+      "children": [
+        {
+          "class": "Sound",
+          "id": "0cf391810727492a98e834bc66e68590",
+          "props": {
+            "name": "Win",
+            "attributes": "",
+            "tags": "",
+            "file": "win.wav",
+            "volume": 0.5,
+            "speed": 1.0,
+            "range": 0.0,
+            "looped": false,
+            "autoplay": false
+          },
+          "children": []
+        },
+        {
+          "class": "Sound",
+          "id": "b14140b57c4f447ca2b99218908d6586",
+          "props": {
+            "name": "Fail",
+            "attributes": "",
+            "tags": "",
+            "file": "fail.wav",
+            "volume": 0.5,
+            "speed": 1.0,
+            "range": 0.0,
+            "looped": false,
+            "autoplay": false
+          },
+          "children": []
+        }
+      ]
+    }
+  ]
+}

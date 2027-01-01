@@ -1,0 +1,224 @@
+{
+  "class": "Game",
+  "id": "93c54d35e391452aae4befeff5c463c7",
+  "props": {
+    "name": "Spreadsheet"
+  },
+  "children": [
+    {
+      "class": "Workspace",
+      "id": "e31cf63a30704b15b064a1d26f940756",
+      "props": {
+        "name": "Workspace"
+      },
+      "children": []
+    },
+    {
+      "class": "Lighting",
+      "id": "76f66cdc75b547628af1fab4525c4654",
+      "props": {
+        "name": "Lighting"
+      },
+      "children": []
+    },
+    {
+      "class": "Gui",
+      "id": "8280103f4a4445859c5fe93ffa9c17b8",
+      "props": {
+        "name": "Gui"
+      },
+      "children": [
+        {
+          "class": "Window",
+          "id": "d3ef504a2cf74de483f7b2a10b32dced",
+          "props": {
+            "name": "Sheet",
+            "title": "Spreadsheet",
+            "width": 700,
+            "height": 460
+          },
+          "children": [
+            {
+              "class": "TextBox",
+              "id": "1b2d826854484f4b8b6455840815b6c7",
+              "props": {
+                "name": "Formula",
+                "position": [
+                  0.0,
+                  8.0,
+                  0.0,
+                  8.0
+                ],
+                "size": [
+                  1.0,
+                  -16.0,
+                  0.0,
+                  28.0
+                ],
+                "visible": true,
+                "text_size": 14,
+                "text": "",
+                "placeholder": "Value, or a formula like =SUM(B2:B4)"
+              },
+              "children": []
+            },
+            {
+              "class": "DataGrid",
+              "id": "4c9bff547609448c803b76c320016d1a",
+              "props": {
+                "name": "Grid",
+                "position": [
+                  0.0,
+                  8.0,
+                  0.0,
+                  44.0
+                ],
+                "size": [
+                  1.0,
+                  -16.0,
+                  1.0,
+                  -96.0
+                ],
+                "visible": true,
+                "text_size": 14,
+                "rows": 100,
+                "columns": 26,
+                "cells": {
+                  "A1": "Item",
+                  "B1": "Cost",
+                  "A2": "Paint",
+                  "B2": "12.5",
+                  "A3": "Brushes",
+                  "B3": "7",
+                  "A4": "Canvas",
+                  "B4": "20",
+                  "A5": "Total",
+                  "B5": "=SUM(B2:B4)"
+                }
+              },
+              "children": []
+            },
+            {
+              "class": "Frame",
+              "id": "93ff732afb84489485ee49e4a8328081",
+              "props": {
+                "name": "Toolbar",
+                "position": [
+                  0.0,
+                  8.0,
+                  1.0,
+                  -44.0
+                ],
+                "size": [
+                  1.0,
+                  -16.0,
+                  0.0,
+                  36.0
+                ],
+                "visible": true,
+                "text_size": 14
+              },
+              "children": [
+                {
+                  "class": "Layout",
+                  "id": "ce3e770a61054e7184e609d1d25b3cf7",
+                  "props": {
+                    "name": "Layout",
+                    "direction": "horizontal",
+                    "padding": 4,
+                    "fill": false
+                  },
+                  "children": []
+                },
+                {
+                  "class": "Button",
+                  "id": "aab69d48debf4449808b91097290f030",
+                  "props": {
+                    "name": "Save",
+                    "position": [
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ],
+                    "size": [
+                      0.0,
+                      100.0,
+                      0.0,
+                      28.0
+                    ],
+                    "visible": true,
+                    "text_size": 14,
+                    "text": "Save"
+                  },
+                  "children": []
+                },
+                {
+                  "class": "Label",
+                  "id": "de2d4c00759942ad8a7f531634ff8789",
+                  "props": {
+                    "name": "Status",
+                    "position": [
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ],
+                    "size": [
+                      0.0,
+                      200.0,
+                      0.0,
+                      28.0
+                    ],
+                    "visible": true,
+                    "text_size": 14,
+                    "text": "",
+                    "align": "left"
+                  },
+                  "children": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "class": "Scripts",
+      "id": "66b9cfa1b88d431783b7d8a8d4369e44",
+      "props": {
+        "name": "Scripts"
+      },
+      "children": [
+        {
+          "class": "Script",
+          "id": "cd93837e8ef4423984935fa855119ec5",
+          "props": {
+            "name": "Main",
+            "language": "python",
+            "compiled": false,
+            "enabled": true
+          },
+          "source_file": "Main_cd93837e8ef4423984935fa855119ec5.py",
+          "children": []
+        }
+      ]
+    },
+    {
+      "class": "Storage",
+      "id": "bf3b6ff0172140c883ee9667c21ae64c",
+      "props": {
+        "name": "Storage"
+      },
+      "children": []
+    },
+    {
+      "class": "Assets",
+      "id": "12aa50b1b05744cabdb0389e7d04330d",
+      "props": {
+        "name": "Assets"
+      },
+      "children": []
+    }
+  ]
+}

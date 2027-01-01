@@ -1,0 +1,507 @@
+{
+  "class": "Game",
+  "id": "afde94dabe6543e495a9a91473e1a695",
+  "props": {
+    "name": "Calculator"
+  },
+  "children": [
+    {
+      "class": "Workspace",
+      "id": "fd68b7efee3e4b32b7ced56002616521",
+      "props": {
+        "name": "Workspace"
+      },
+      "children": []
+    },
+    {
+      "class": "Lighting",
+      "id": "7dd9def91b924e7ba152f248ab411d7d",
+      "props": {
+        "name": "Lighting"
+      },
+      "children": []
+    },
+    {
+      "class": "Gui",
+      "id": "51b343bc20b948508d0c2997e2db6873",
+      "props": {
+        "name": "Gui"
+      },
+      "children": [
+        {
+          "class": "Window",
+          "id": "4e1663874f214f4f90c15f79f3ab5c67",
+          "props": {
+            "name": "Calculator",
+            "title": "Calculator",
+            "width": 320,
+            "height": 440
+          },
+          "children": [
+            {
+              "class": "Label",
+              "id": "0fbf49d30e214c3d865f562452111600",
+              "props": {
+                "name": "Display",
+                "position": [
+                  0.0,
+                  8.0,
+                  0.0,
+                  8.0
+                ],
+                "size": [
+                  1.0,
+                  -16.0,
+                  0.2,
+                  -8.0
+                ],
+                "visible": true,
+                "text_size": 36,
+                "text": "0",
+                "align": "right"
+              },
+              "children": []
+            },
+            {
+              "class": "Button",
+              "id": "7714782eaf07446688a3f2271f232962",
+              "props": {
+                "name": "C",
+                "position": [
+                  0.0,
+                  4.0,
+                  0.2,
+                  4.0
+                ],
+                "size": [
+                  1.0,
+                  -8.0,
+                  0.16,
+                  -8.0
+                ],
+                "visible": true,
+                "text_size": 22,
+                "text": "C"
+              },
+              "children": []
+            },
+            {
+              "class": "Button",
+              "id": "89ecd49c9dcf42ca9f5f2335d7181fa9",
+              "props": {
+                "name": "7",
+                "position": [
+                  0.0,
+                  4.0,
+                  0.36,
+                  4.0
+                ],
+                "size": [
+                  0.25,
+                  -8.0,
+                  0.16,
+                  -8.0
+                ],
+                "visible": true,
+                "text_size": 22,
+                "text": "7"
+              },
+              "children": []
+            },
+            {
+              "class": "Button",
+              "id": "8d53c075696f4c169aab465d55ef9b79",
+              "props": {
+                "name": "8",
+                "position": [
+                  0.25,
+                  4.0,
+                  0.36,
+                  4.0
+                ],
+                "size": [
+                  0.25,
+                  -8.0,
+                  0.16,
+                  -8.0
+                ],
+                "visible": true,
+                "text_size": 22,
+                "text": "8"
+              },
+              "children": []
+            },
+            {
+              "class": "Button",
+              "id": "84c030c6f904401a898c5ec4b4156dee",
+              "props": {
+                "name": "9",
+                "position": [
+                  0.5,
+                  4.0,
+                  0.36,
+                  4.0
+                ],
+                "size": [
+                  0.25,
+                  -8.0,
+                  0.16,
+                  -8.0
+                ],
+                "visible": true,
+                "text_size": 22,
+                "text": "9"
+              },
+              "children": []
+            },
+            {
+              "class": "Button",
+              "id": "c9bbacc470cf4314a8871985d0cabb80",
+              "props": {
+                "name": "/",
+                "position": [
+                  0.75,
+                  4.0,
+                  0.36,
+                  4.0
+                ],
+                "size": [
+                  0.25,
+                  -8.0,
+                  0.16,
+                  -8.0
+                ],
+                "visible": true,
+                "text_size": 22,
+                "text": "/"
+              },
+              "children": []
+            },
+            {
+              "class": "Button",
+              "id": "57be6f1ff8a64fe1b4f9c669ff310f17",
+              "props": {
+                "name": "4",
+                "position": [
+                  0.0,
+                  4.0,
+                  0.52,
+                  4.0
+                ],
+                "size": [
+                  0.25,
+                  -8.0,
+                  0.16,
+                  -8.0
+                ],
+                "visible": true,
+                "text_size": 22,
+                "text": "4"
+              },
+              "children": []
+            },
+            {
+              "class": "Button",
+              "id": "45a64c085a6a4e8f993be6c052827805",
+              "props": {
+                "name": "5",
+                "position": [
+                  0.25,
+                  4.0,
+                  0.52,
+                  4.0
+                ],
+                "size": [
+                  0.25,
+                  -8.0,
+                  0.16,
+                  -8.0
+                ],
+                "visible": true,
+                "text_size": 22,
+                "text": "5"
+              },
+              "children": []
+            },
+            {
+              "class": "Button",
+              "id": "7819c57f025b4149a70107e2c52c1738",
+              "props": {
+                "name": "6",
+                "position": [
+                  0.5,
+                  4.0,
+                  0.52,
+                  4.0
+                ],
+                "size": [
+                  0.25,
+                  -8.0,
+                  0.16,
+                  -8.0
+                ],
+                "visible": true,
+                "text_size": 22,
+                "text": "6"
+              },
+              "children": []
+            },
+            {
+              "class": "Button",
+              "id": "0d9797cf9ab34676bacf542aba664d56",
+              "props": {
+                "name": "*",
+                "position": [
+                  0.75,
+                  4.0,
+                  0.52,
+                  4.0
+                ],
+                "size": [
+                  0.25,
+                  -8.0,
+                  0.16,
+                  -8.0
+                ],
+                "visible": true,
+                "text_size": 22,
+                "text": "*"
+              },
+              "children": []
+            },
+            {
+              "class": "Button",
+              "id": "057c9cbfd7dd4819a58aaee1d84c06ff",
+              "props": {
+                "name": "1",
+                "position": [
+                  0.0,
+                  4.0,
+                  0.6799999999999999,
+                  4.0
+                ],
+                "size": [
+                  0.25,
+                  -8.0,
+                  0.16,
+                  -8.0
+                ],
+                "visible": true,
+                "text_size": 22,
+                "text": "1"
+              },
+              "children": []
+            },
+            {
+              "class": "Button",
+              "id": "fe39a4b708d3481e93ebc57cfb8b1313",
+              "props": {
+                "name": "2",
+                "position": [
+                  0.25,
+                  4.0,
+                  0.6799999999999999,
+                  4.0
+                ],
+                "size": [
+                  0.25,
+                  -8.0,
+                  0.16,
+                  -8.0
+                ],
+                "visible": true,
+                "text_size": 22,
+                "text": "2"
+              },
+              "children": []
+            },
+            {
+              "class": "Button",
+              "id": "3414772adc904304b5122a5eb434c4f1",
+              "props": {
+                "name": "3",
+                "position": [
+                  0.5,
+                  4.0,
+                  0.6799999999999999,
+                  4.0
+                ],
+                "size": [
+                  0.25,
+                  -8.0,
+                  0.16,
+                  -8.0
+                ],
+                "visible": true,
+                "text_size": 22,
+                "text": "3"
+              },
+              "children": []
+            },
+            {
+              "class": "Button",
+              "id": "ea33a3eecafa463ea7d661f466b7f75c",
+              "props": {
+                "name": "-",
+                "position": [
+                  0.75,
+                  4.0,
+                  0.6799999999999999,
+                  4.0
+                ],
+                "size": [
+                  0.25,
+                  -8.0,
+                  0.16,
+                  -8.0
+                ],
+                "visible": true,
+                "text_size": 22,
+                "text": "-"
+              },
+              "children": []
+            },
+            {
+              "class": "Button",
+              "id": "496bfc160b0848368f7bd8d921769e7e",
+              "props": {
+                "name": "0",
+                "position": [
+                  0.0,
+                  4.0,
+                  0.8400000000000001,
+                  4.0
+                ],
+                "size": [
+                  0.25,
+                  -8.0,
+                  0.16,
+                  -8.0
+                ],
+                "visible": true,
+                "text_size": 22,
+                "text": "0"
+              },
+              "children": []
+            },
+            {
+              "class": "Button",
+              "id": "89b1d1056d7542b79454ce28767706ce",
+              "props": {
+                "name": ".",
+                "position": [
+                  0.25,
+                  4.0,
+                  0.8400000000000001,
+                  4.0
+                ],
+                "size": [
+                  0.25,
+                  -8.0,
+                  0.16,
+                  -8.0
+                ],
+                "visible": true,
+                "text_size": 22,
+                "text": "."
+              },
+              "children": []
+            },
+            {
+              "class": "Button",
+              "id": "a875340d86b143dc8315b3b0e20ad7ce",
+              "props": {
+                "name": "=",
+                "position": [
+                  0.5,
+                  4.0,
+                  0.8400000000000001,
+                  4.0
+                ],
+                "size": [
+                  0.25,
+                  -8.0,
+                  0.16,
+                  -8.0
+                ],
+                "visible": true,
+                "text_size": 22,
+                "text": "="
+              },
+              "children": []
+            },
+            {
+              "class": "Button",
+              "id": "4bcd17b76030402aae68b2e954246e1b",
+              "props": {
+                "name": "+",
+                "position": [
+                  0.75,
+                  4.0,
+                  0.8400000000000001,
+                  4.0
+                ],
+                "size": [
+                  0.25,
+                  -8.0,
+                  0.16,
+                  -8.0
+                ],
+                "visible": true,
+                "text_size": 22,
+                "text": "+"
+              },
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "class": "Scripts",
+      "id": "984920da1399493996568db9abffa513",
+      "props": {
+        "name": "Scripts"
+      },
+      "children": [
+        {
+          "class": "ModuleScript",
+          "id": "bf57951821a44433b2ce15b44a2e8b77",
+          "props": {
+            "name": "Logic"
+          },
+          "source_file": "Logic_bf57951821a44433b2ce15b44a2e8b77.py",
+          "children": []
+        },
+        {
+          "class": "Script",
+          "id": "7d883a4bce244719b4d3766555cef54a",
+          "props": {
+            "name": "Main",
+            "language": "python",
+            "compiled": false,
+            "enabled": true
+          },
+          "source_file": "Main_7d883a4bce244719b4d3766555cef54a.py",
+          "children": []
+        }
+      ]
+    },
+    {
+      "class": "Storage",
+      "id": "932670ebd7e24253bb4eef4b74ab5629",
+      "props": {
+        "name": "Storage"
+      },
+      "children": []
+    },
+    {
+      "class": "Assets",
+      "id": "6281aecc118d4369b0ca76e88165429d",
+      "props": {
+        "name": "Assets"
+      },
+      "children": []
+    }
+  ]
+}

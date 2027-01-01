@@ -1,0 +1,11 @@
+__pycache__/
+*.bak
+*.tmp
+.pytest_cache/
+*.so
+*.zip
+dist/
+build/
+packaging/.venv/
+.claude/
+.DS_Store

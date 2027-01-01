@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>$title</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #17181c; color: #e3e6eb;
+               font: 14px system-ui, sans-serif; }
+  #stage { height: 100%; display: flex; align-items: center; justify-content: center; flex-wrap: wrap; }
+  #status { position: fixed; inset: 45% 0 auto; text-align: center; }
+  #log { position: fixed; left: 8px; bottom: 8px; max-height: 30%; overflow: auto; margin: 0; padding: 8px;
+         background: #000c; color: #ffa8a8; }
+  section { position: relative; overflow: hidden; background: #f0f0f0; color: #111; }
+  canvas { position: absolute; inset: 0; width: 100%; height: 100%; touch-action: none; }
+  canvas.over, .frame:empty { pointer-events: none; }
+  .w { position: absolute; box-sizing: border-box; margin: 0; font-family: inherit; overflow: hidden; }
+  .label { display: flex; pointer-events: none; }
+  canvas ~ .label { color: white; }
+  button { border: 1px solid #0003; border-radius: 4px; background: #fff; color: #111; cursor: pointer; }
+  button img { max-height: 80%; vertical-align: middle; margin-right: 4px; }
+  input.text, textarea { border: 1px solid #0004; border-radius: 3px; padding: 0 6px; }
+  .check { display: flex; align-items: center; gap: 6px; }
+  .slider.vertical { writing-mode: vertical-lr; direction: rtl; }
+  .progress { background: #0003; } .progress i { display: block; height: 100%; background: #3d8bff; }
+  .progress span { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; }
+  .image { background-position: center; background-repeat: no-repeat; }
+  .grid { overflow: auto; background: white; } table { border-collapse: collapse; }
+  th { background: #e4e6ea; font-weight: normal; min-width: 32px; border: 1px solid #ccc; }
+  td { border: 1px solid #ddd; padding: 0; } td input { border: 0; width: 80px; font: inherit; padding: 2px 4px; }
+</style>
+<div id="stage"></div>
+<div id="status">Starting Python...</div>
+<pre id="log" hidden></pre>
+<script>window.PYENGINE = $config;</script>
+<script src="${loader}pyodide.js"></script>
+<script src="shaders.js"></script>
+<script src="player.js"></script>
